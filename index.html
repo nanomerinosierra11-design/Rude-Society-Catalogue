@@ -5,17 +5,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RUDE SOCIETY · Holiday Gift Guide</title>
 <meta name="claude:search" content="Catálogo navideño de joyería fina en forma de tienda web e app instalable. Se navega por aretes, anillos, collares, pulseras y dijes con foto y precio en pesos, se arma una lista de favoritos y se envía el pedido por WhatsApp. Estilo azul marino profundo con crema y tipografía serif elegante, como un lookbook de joyería de lujo.">
-<meta name="theme-color" content="#0e1c36">
+<meta name="theme-color" content="#0c1426">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Rude Society">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="manifest" href="manifest.json">
-<link rel="apple-touch-icon" href="img/icon-180.png">
-<link rel="icon" href="img/icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/icon-180.png">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="img/icon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="img/icon-16.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/icon-192.png">
+<meta property="og:image" content="https://www.rudesociety.mx/img/icon-512.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500&display=swap">
 <style>
-:root{color-scheme:light dark;--navy:#0e1c36;--navy2:#16284a;--cream:#f4eee4;--red:#a3202c;--bg:light-dark(#f4eee4,#0b1629);--card:light-dark(#fffdf9,#13233f);--ink:light-dark(#14203a,#f1ebe0);--mute:light-dark(#5d6577,#a9b0c0);--line:light-dark(#e2d9ca,#24365a)}
+:root{color-scheme:light dark;--navy:#0c1426;--navy2:#16284a;--cream:#f4eee4;--red:#a3202c;--bg:light-dark(#f4eee4,#0b1629);--card:light-dark(#fffdf9,#13233f);--ink:light-dark(#14203a,#f1ebe0);--mute:light-dark(#5d6577,#a9b0c0);--line:light-dark(#e2d9ca,#24365a)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Jost,system-ui,sans-serif;overflow-x:clip}
@@ -32,13 +36,13 @@ img{display:block;max-width:100%}
 <style>
 header{position:sticky;top:0;z-index:20;background:var(--navy);color:var(--cream);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px max(16px,calc((100% - 1240px)/2))}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:inherit}
-.logo b{font:500 30px/1 "Cormorant Garamond",serif;letter-spacing:-1px}
+.logo img{height:40px;width:auto}
 .logo span{font-size:12px;letter-spacing:.2em;line-height:1.2}
 .listbtn{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:1px solid #f4eee466;border-radius:999px;background:none}
 .listbtn em{font-style:normal;background:var(--red);color:#fff;border-radius:999px;min-width:22px;height:22px;display:grid;place-items:center;font-size:13px;padding:0 6px}
 </style>
 <header>
-  <a class="logo" href="#todo"><b>RS</b><span>RUDE SOCIETY<br>FINE JEWELRY</span></a>
+  <a class="logo" href="#todo"><img src="img/logo-rs.png" alt="RS"><span>RUDE SOCIETY<br>FINE JEWELRY</span></a>
   <button class="listbtn" id="openList" aria-label="Abrir mi lista">♡ Mi lista <em id="count">0</em></button>
 </header>
 
@@ -125,7 +129,7 @@ footer a{color:var(--cream)}
 footer p{margin:6px 0;color:#d9d3c8}
 </style>
 <footer>
-  <div><h2>Happy Holidays</h2><p>Precios en pesos mexicanos (MXN).<br>Piezas sujetas a disponibilidad.</p></div>
+  <div><img src="img/logo-rs.png" alt="RUDE SOCIETY" style="height:64px;width:auto;margin-bottom:12px"><h2>Happy Holidays</h2><p>Precios en pesos mexicanos (MXN).<br>Piezas sujetas a disponibilidad.</p></div>
   <div><p><b>Pedidos directos por WhatsApp</b></p>
     <p><a href="https://wa.me/525551074426">55 5107 4426</a></p>
     <p><a href="https://wa.me/525559093980">55 5909 3980</a></p></div>
